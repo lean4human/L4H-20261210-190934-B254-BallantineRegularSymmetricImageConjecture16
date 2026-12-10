@@ -9,5 +9,36 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-190934-B254-BallantineRegularSymmetricImageConjecture16",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Decide whether the following universal claim holds. For every integer $n\\ge 0$ and every $d\\in\\{2,3,4,5\\}$, $r_{d,2}(n)-r_{d,3}(n)$ equals the printed entry below. The column for $d$ specifies a modulus $m$, and the row is the least nonnegative residue $a=n\\bmod m$. Take the difference in the integers.\n\n$$\n\\begin{array}{c|cccc}\na & d=2\\ (m=2) & d=3\\ (m=6) & d=4\\ (m=4) & d=5\\ (m=10)\\\\\n\\hline\n0 & \\lfloor(n+2)/4\\rfloor & 2\\lfloor n/6\\rfloor & \\lfloor n/4\\rfloor & 3\\lfloor n/10\\rfloor\\\\\n1 & 0 & \\lfloor n/6\\rfloor & \\lfloor n/4\\rfloor & 4\\lfloor n/10\\rfloor\\\\\n2 & & \\lfloor n/6\\rfloor+1 & \\lfloor n/4\\rfloor+1 & 3\\lfloor n/10\\rfloor\\\\\n3 & & 2\\lfloor n/6\\rfloor+1 & \\lfloor n/4\\rfloor+1 & 3\\lfloor n/10\\rfloor+1\\\\\n4 & & \\lfloor n/6\\rfloor+1 & & 3\\lfloor n/10\\rfloor+1\\\\\n5 & & \\lfloor n/6\\rfloor+1 & & 3\\lfloor n/10\\rfloor+2\\\\\n6 & & & & 4\\lfloor n/10\\rfloor+2\\\\\n7 & & & & 3\\lfloor n/10\\rfloor+2\\\\\n8 & & & & 3\\lfloor n/10\\rfloor+2\\\\\n9 & & & & 3\\lfloor n/10\\rfloor+3\n\\end{array}\n$$",
+          "title": "Regular elementary symmetric image counts (Ballantine et al., Conjecture 16)",
+          "value": "The table predicts how regularity affects the difference between the degree-two and degree-three image counts in each of four residue-class systems."
+        },
+        "zh": {
+          "statement": "判断下列全称命题是否成立。对每个非负整数 $n$ 和每个 $d\\in\\{2,3,4,5\\}$，$r_{d,2}(n)-r_{d,3}(n)$ 都等于下表中的对应值。每一列给出 $d$ 对应的模数 $m$，行号 $a=n\\bmod m$ 取最小非负剩余。两计数在整数中相减。\n\n$$\n\\begin{array}{c|cccc}\na & d=2\\ (m=2) & d=3\\ (m=6) & d=4\\ (m=4) & d=5\\ (m=10)\\\\\n\\hline\n0 & \\lfloor(n+2)/4\\rfloor & 2\\lfloor n/6\\rfloor & \\lfloor n/4\\rfloor & 3\\lfloor n/10\\rfloor\\\\\n1 & 0 & \\lfloor n/6\\rfloor & \\lfloor n/4\\rfloor & 4\\lfloor n/10\\rfloor\\\\\n2 & & \\lfloor n/6\\rfloor+1 & \\lfloor n/4\\rfloor+1 & 3\\lfloor n/10\\rfloor\\\\\n3 & & 2\\lfloor n/6\\rfloor+1 & \\lfloor n/4\\rfloor+1 & 3\\lfloor n/10\\rfloor+1\\\\\n4 & & \\lfloor n/6\\rfloor+1 & & 3\\lfloor n/10\\rfloor+1\\\\\n5 & & \\lfloor n/6\\rfloor+1 & & 3\\lfloor n/10\\rfloor+2\\\\\n6 & & & & 4\\lfloor n/10\\rfloor+2\\\\\n7 & & & & 3\\lfloor n/10\\rfloor+2\\\\\n8 & & & & 3\\lfloor n/10\\rfloor+2\\\\\n9 & & & & 3\\lfloor n/10\\rfloor+3\n\\end{array}\n$$",
+          "title": "正则初等对称像的计数差（Ballantine 等猜想 16）",
+          "value": "该表对照四种同余分类，预测正则条件下二次与三次初等对称像的计数差。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Cristina Ballantine",
+          "George Beck",
+          "Mircea Merca",
+          "Bruce E. Sagan"
+        ],
+        "locator": "arXiv:2409.11268v3, Section 5, Conjecture 16 and its full table, printed and PDF p. 19.",
+        "path": "README.md",
+        "prior_credit": "Ballantine, Beck, Merca, and Sagan posed Conjecture 16. The Trureturing contributors refute it in D5.S1.Recurrence.Partitions.BallantineRegularSymmetricImageRefutation.result at commit 5f1bb01d92f79c036c93b564d2a7931573620ef4, using d=5 and n=4.",
+        "revision": "5ff595047f74476044661b628ebf35bb19c4ce40",
+        "sha256": "736b09c173942114b1c2af30019d450fcb10ca22721b9a2883d54cc1a961c640"
+      },
+      "state": "preparing",
+      "target_digest": "c08b5c8c05f9896a5fb25e426ff1bd33f9b029a59062a1b6637b00dde2d6e045"
+    }
+  }
 }
