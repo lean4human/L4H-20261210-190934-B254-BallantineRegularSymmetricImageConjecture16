@@ -24,6 +24,30 @@
           "value": "该表对照四种同余分类，预测正则条件下二次与三次初等对称像的计数差。"
         }
       },
+      "review": {
+        "boundary_cases": "零的唯一分拆为空，低于所需长度时像集为空。四列只在合法余数上取值，所有有效余数均有分支。权重四、除数五固定在模十的余数四。",
+        "correspondence": {
+          "conclusion": "目标断言二次与三次正则像的基数之差在整数中等于相应表项。五正则、权重四的计数差为二，原表给出一，所以该全称等式有反例。",
+          "correspondence": "Nat.Partition 以部件多重集表示分拆。powersetCard 后映射乘积保留像内重数，Finset.image 合并相同像，filter 和 card 给出正则像的计数。每个余数分支使用自然数除法表示原表的下取整。",
+          "definitions": "第 1 节第 2 页定义分拆、空分拆、长度下限和初等对称像，第 3 页给出重复乘积的例子及像集记号。第 5 节第 19 页在猜想 16 前定义正则性和正则像的计数。",
+          "hypotheses": "权重是非负整数，正则性除数遍历二、三、四、五。输入分拆的部件为正整数，计算第 k 次像时先要求长度至少为 k，再在像的部件上检查可整除性。",
+          "reviewer": "site-review-ZW3PZUKwWGModzFJRpK262FbeE9oKvAil_9-erur3so",
+          "scope": "审核对象为第 4 版双语题面及固定 Lean 目标，覆盖 22 个表项。原论文给出猜想，固定提交的 Lean 声明提供后续否证，蓝图及档案提供同一否证的旁证和定位。",
+          "source_statement": "Ballantine、Beck、Merca 与 Sagan 的 arXiv:2409.11268v3 第 5 节猜想 16，印刷及 PDF 第 19 页。英文、中文和 Lean 均保留四列模数二、六、四、十以及合计 22 个可达表项。"
+        },
+        "dependencies": "论文第 1 节及第 5 节提供数学定义与表格。目标使用 Mathlib 的自然数分拆、多重集和有限集。固定反驳模块与蓝图的公开字节已比对，独立枚举复算反例。",
+        "domains": "权重和部件取自然数，分拆部件严格为正。次数在目标中固定为二和三，正则性除数为二至五，计数差和表值在整数中比较。",
+        "evidence": {
+          "audit_sha256": "ce30bb13176f3d99032194f8234011265b87e4eae4dc346abcd4ab2f46900845",
+          "owner_pull_request": 1,
+          "proposal_sha256": "87a1c907e930dee7559b2c3eb71bc13990c40c8f7dff1c504f2c4f7401d59927"
+        },
+        "nonvacuity": "权重四分拆有五个。长度至少二和至少三的分拆分别产生四个及两个不同像，全部五正则，因此该实例的两项计数非空且足以检验全称断言。",
+        "preparer": "site-publication-ef2d2e6b490546716e5f36e0e748ec615dd3f757",
+        "reviewer": "site-review-ZW3PZUKwWGModzFJRpK262FbeE9oKvAil_9-erur3so",
+        "source_sha256": "54f0b781ce499166b42633c7888decae6cf964f022fc53f73c22c09f9b5124db",
+        "target_digest": "c08b5c8c05f9896a5fb25e426ff1bd33f9b029a59062a1b6637b00dde2d6e045"
+      },
       "source": {
         "authors": [
           "Cristina Ballantine",
@@ -37,7 +61,7 @@
         "revision": "ef2d2e6b490546716e5f36e0e748ec615dd3f757",
         "sha256": "54f0b781ce499166b42633c7888decae6cf964f022fc53f73c22c09f9b5124db"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "c08b5c8c05f9896a5fb25e426ff1bd33f9b029a59062a1b6637b00dde2d6e045"
     }
   }
