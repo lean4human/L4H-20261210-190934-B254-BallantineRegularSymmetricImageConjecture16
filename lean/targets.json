@@ -34,8 +34,8 @@
         "locator": "arXiv:2409.11268v3, Section 5, Conjecture 16 and its full table, printed and PDF p. 19.",
         "path": "README.md",
         "prior_credit": "Ballantine, Beck, Merca, and Sagan posed Conjecture 16. The Trureturing contributors refute it in D5.S1.Recurrence.Partitions.BallantineRegularSymmetricImageRefutation.result at commit 5f1bb01d92f79c036c93b564d2a7931573620ef4, using d=5 and n=4.",
-        "revision": "5ff595047f74476044661b628ebf35bb19c4ce40",
-        "sha256": "736b09c173942114b1c2af30019d450fcb10ca22721b9a2883d54cc1a961c640"
+        "revision": "ef2d2e6b490546716e5f36e0e748ec615dd3f757",
+        "sha256": "54f0b781ce499166b42633c7888decae6cf964f022fc53f73c22c09f9b5124db"
       },
       "state": "preparing",
       "target_digest": "c08b5c8c05f9896a5fb25e426ff1bd33f9b029a59062a1b6637b00dde2d6e045"
